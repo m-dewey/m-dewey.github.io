@@ -4,9 +4,49 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "this is an &lt;h1&gt; element\n\n\nthis is an &lt;h1&gt; element of class title\n\n\nthis is a &lt;p&gt; element\n\n\nthis is a &lt;p&gt; element of class title\n\n— # three dashes is markdown syntax for creating a horizontal line across your page\n\nThis paragraph is orange.\n\n\nThis paragraph is centered.\n\n\nThis paragraph has no styling.\n\n\nThis level-2 header is centered\n\n\n\nThis level-3 header is both centered and orange\n\n\nThis paragraph is orange and bolded using markdown syntax (yes, you can combine markdown and html!).\n\n\nQuarto syntax\nSome text with just this section styled\n\n\nHTML syntax\n\nSome text with just this section styled\n\n\n\nQuarto syntax\n\nSome element (e.g. text) to style\n\n\n\nHTML syntax\n\nSome element (e.g. text) to style",
+    "text": "The following map integrates 2015 USGS water use data and surface water data from the tigris package. Although existing water rights and transbasin transfers invalidate the story conveyed by this map, it’s nonetheless a useful visualization of water-mapping capabilities within R.",
     "crumbs": [
       "Projects"
+    ]
+  },
+  {
+    "objectID": "projects.html#interactive-spatial-map",
+    "href": "projects.html#interactive-spatial-map",
+    "title": "Projects",
+    "section": "",
+    "text": "The following map integrates 2015 USGS water use data and surface water data from the tigris package. Although existing water rights and transbasin transfers invalidate the story conveyed by this map, it’s nonetheless a useful visualization of water-mapping capabilities within R.",
+    "crumbs": [
+      "Projects"
+    ]
+  },
+  {
+    "objectID": "projects.html#multi-criterion-decision-analysis",
+    "href": "projects.html#multi-criterion-decision-analysis",
+    "title": "Projects",
+    "section": "Multi-Criterion Decision Analysis",
+    "text": "Multi-Criterion Decision Analysis\nA Multi-Criterion Decision Analysis (MCDA) was undertaken to examine waste diversion solutions for Colorado Springs. Main objectives included identification of appropriate solutions, relevant criteria impacting sustainable outcomes, and stakeholder importance factors, ultimately using all three to investigate the best alternative for the city. Alternatives included Business as Usual, Pay-As-You-Throw, Composing, and Anaerobic Digestion. Three stakeholder groups were identified: Residential Waste Generators, Waste Managers, and Colorado Springs Government. Several criteria were identified for their relevance to one or all the alternatives and ranked based on stakeholder preferences using value-based and outranking-based methodology (WAM and PROMETHEE, respectively).\nAlthough several alternatives scored highly for individual criteria, one alternative stood out. The Pay-As-You-Throw alternative was highly rated across criteria and ranked the highest across stakeholder importance factors. This was consistent across WAM and PROMETHEE models. Overall, the results of the MCDA indicate that the most promising waste diversion alternative for Colorado Springs is a Pay-As-You-Throw program.\nTo view the full report, please reach out.\n\nMCDA Data\n\n\n\nFigure 1. Data Collected on Alternative Criteria",
+    "crumbs": [
+      "Projects"
+    ]
+  },
+  {
+    "objectID": "coursework.html",
+    "href": "coursework.html",
+    "title": "Academic Expertise",
+    "section": "",
+    "text": "The PSM has exposed me to a wide range of water sub-disciplines. Those include:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSimilarly, I built a foundation in science during my undergrad. That foundation includes:",
+    "crumbs": [
+      "Academic Expertise"
+    ]
+  },
+  {
+    "objectID": "coursework.html#professional-science-masters",
+    "href": "coursework.html#professional-science-masters",
+    "title": "Academic Expertise",
+    "section": "",
+    "text": "The PSM has exposed me to a wide range of water sub-disciplines. Those include:",
+    "crumbs": [
+      "Academic Expertise"
     ]
   },
   {
@@ -14,14 +54,14 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "About this site\n\n\n[1] 2"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Maddy Dewey",
     "section": "",
-    "text": "Purpose-Driven Problem Solver | Where People, Data, and Water Intersect\n\nMy focus is water resources. I’ve spent the past decade honing skills in stakeholder relations and data science, ultimately searching for a meaningful field to apply myself. My lightbulb moment struck when I learned about work in water; it’s dynamic, community-centered, data-driven, and multidisciplinary. That has become my why.\n\nEDUCATION\nColorado State University\n PSM in Ecosystem Science & Sustainability | Expected May 2027\n Certificate in Water Resources | Expected May 2027\nLewis & Clark College\n BA Biochemistry | 2014-2018",
+    "text": "PURPOSE-DRIVEN PROBLEM SOLVER | Where People, Data, & Water Intersect\n\nMy focus is water resources. I’ve spent the past decade honing skills in stakeholder relations and data science, ultimately searching for a meaningful field to apply myself. Realization dawned when I learned about work in water; it’s dynamic, community-centered, data-driven, and multidisciplinary. Those features reflect my personal values and strengths and water has become my why.\n\n EDUCATION\nColorado State University\n\nPSM Ecosystem Science & Sustainability | Expected May 2027\n\n\nCertificate in Water Resources | Expected May 2027\n\nLewis & Clark College\n\nBA Biochemistry | 2014-2018",
     "crumbs": [
       "About"
     ]

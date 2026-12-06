@@ -23,9 +23,12 @@ website:
     - href: projects.qmd
       text: Projects
     - href: coursework.qmd
-      text: Expertise
-  page-footer:
-    left: Copyright 2026, Maddy Dewey
+      text: Academic Expertise
+  page-footer: 
+    left: |
+      Note: the Projects page takes 10-15 seconds to load
+      <br>
+      Copyright 2026, Maddy Dewey
 
 format:
   html:
@@ -36,3 +39,7 @@ format:
 
 editor: visual
 
+execute:
+  echo: false
+  message: false
+  warning: false

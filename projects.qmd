@@ -1,75 +1,128 @@
 ---
 title: "Projects"
+format:
+  html:
+    anchor-sections: false
+    toc: true
+    toc-depth: 4
+    toc-location: right
+    toc-title: "On this Page"
 ---
 
-<h1>this is an `<h1>` element</h1>
+## Interactive Spatial Map
 
-<h1 class="title">
+The following map integrates 2015 USGS water use data and surface water data from the tigris package. Although existing water rights and transbasin transfers invalidate the story conveyed by this map, it's nonetheless a useful visualization of water-mapping capabilities within R.
 
-this is an `<h1>` element of class `title`
+### 2015 Primary Water Source and Total Surface Water Area by Colorado County
 
-</h1>
+```{r}
+#function to check for package installation, then install and load libraries
+packageLoad <-
+  function(x) {
+    for (i in 1:length(x)) {
+      if (!x[i] %in% installed.packages()) {
+        install.packages(x[i])
+      }
+      library(x[i], character.only = TRUE)
+    }
+  }
 
-<p>this is a `<p>` element</p>
+#vector of packages to load
+packages <- c('tidyverse',
+              'sf',
+              'tmap',
+              'rmarkdown',
+              'tigris',
+              'elevatr',
+              'rgbif',
+              'plotly')
 
-<p class="title">
+#load packages
+packageLoad(packages)
+```
 
-this is a `<p>` element of class `title`
+```{r, results='hide'}
+#read in USGS .csv file
+water_use <- read.csv("project_data/USGS_WaterUse_2015_Counties.csv")
 
-</p>
+#pull 2015 tigris county data and make the counties FIP column numeric (not character) for use later in the join
+counties_numeric <- counties(year = 2015) %>%
+  filter(STATEFP == "08") %>%
+  mutate(COUNTYFIPS = as.numeric(COUNTYFP))
 
---- \# three dashes is markdown syntax for creating a horizontal line across your page
+#filter the USGS .csv file by state
+water_use_co <- water_use %>%
+  filter(STATE == "CO")
 
-<p class="orange-text">
+#join the spatial counties data with the non-spatial water_use_co data using the county FIP identifier as the column in-common
+county_water_use_join <- left_join(counties_numeric, water_use_co, by = "COUNTYFIPS")
 
-This paragraph is orange.
+#pivot the output so that groundwater/surface water values are long (one column), not wide (two columns)
+water_pivot_long <- county_water_use_join %>%
+  pivot_longer(cols = c(PS.GWPop, PS.SWPop),
+               names_to = "WATER_SOURCE", 
+               values_to = "WATER_SOURCE_MGD")
 
-</p>
+#pare down the data so it draws more quickly when accessed via a website
+water_pared_long <- water_pivot_long %>%
+  dplyr::select(COUNTY_FIPS = COUNTYFP, COUNTY_NAME = NAMELSAD, COUNTY_SW_AREA = AWATER, WATER_SOURCE, WATER_SOURCE_MGD)
 
-<p class="center-text">
+#to be able to visualize the gw/sw data on a map, isolate the top water source by county so the tmap function has one value to map
+dominant_water_use_county <- water_pared_long %>%
+  group_by(COUNTY_FIPS) %>%
+  slice_max(order_by = WATER_SOURCE_MGD, n = 1, with_ties = FALSE) %>%
+  ungroup()
 
-This paragraph is centered.
+#check that the data I want to map is still a spatial dataset "sf" not just tbl_df
+class(dominant_water_use_county)
+```
 
-</p>
+```{r}
+#| column: screen-right
 
-<p>This paragraph has no styling.</p>
+#make the map display interactively (not static)
+tmap_mode("view")
 
-<h2 class="center-text">
+#create the map using the tmap package
+water_map <- 
+  tm_shape(dominant_water_use_county) +
+  tm_polygons(fill = "WATER_SOURCE",
+              fill.scale = tm_scale_categorical(values = c("PS.GWPop" = "#d8b365", 
+                                                           "PS.SWPop" = "#5ab4ac"),
+                                                labels = c("PS.GWPop" = "Groundwater", 
+                                                           "PS.SWPop" = "Surface Water")),
+              fill.legend = tm_legend(title = "Primary Water Source by County"),
+              popup.vars = c("County" = "COUNTY_NAME",
+                             "Primary Water Source" = "WATER_SOURCE")) +
+  tm_shape(dominant_water_use_county) +
+  tm_bubbles(size = "COUNTY_SW_AREA",
+             fill = "lightblue",
+             fill.legend = tm_legend_hide(),
+             size.legend = tm_legend(title = "Total Surface Water Area (m^2)")) +
+  tm_title(text = "Colorado Counties:\nA 2015 Map of Primary Water Source and Total Surface Water Area") +
+  tm_layout(frame = FALSE) +
+  tm_scalebar(position = c("left", "top")) +
+  tm_compass(position = c("left", "bottom")) +
+  tm_credits(text = "Data Retrieved from USGS and tigris\nCreated by Maddy Dewey 2026", 
+             position = c("right", "bottom")) + 
+  tm_components(c("tm_scalebar", "tm_compass", "tm_credits"), 
+                bg = TRUE, 
+                bg.color = "white", 
+                bg.alpha = 0.5, 
+                frame = FALSE)
 
-This level-2 header is centered
+#display the map
+water_map
+```
 
-</h3>
+## Multi-Criterion Decision Analysis
 
-------------------------------------------------------------------------
+A Multi-Criterion Decision Analysis (MCDA) was undertaken to examine waste diversion solutions for Colorado Springs. Main objectives included identification of appropriate solutions, relevant criteria impacting sustainable outcomes, and stakeholder importance factors, ultimately using all three to investigate the best alternative for the city. Alternatives included Business as Usual, Pay-As-You-Throw, Composing, and Anaerobic Digestion. Three stakeholder groups were identified: Residential Waste Generators, Waste Managers, and Colorado Springs Government. Several criteria were identified for their relevance to one or all the alternatives and ranked based on stakeholder preferences using value-based and outranking-based methodology (WAM and PROMETHEE, respectively).
 
-<h3 class="center-text orange-text">
+Although several alternatives scored highly for individual criteria, one alternative stood out. The Pay-As-You-Throw alternative was highly rated across criteria and ranked the highest across stakeholder importance factors. This was consistent across WAM and PROMETHEE models. Overall, the results of the MCDA indicate that the most promising waste diversion alternative for Colorado Springs is a Pay-As-You-Throw program.
 
-This level-3 header is both centered and orange
+To view the full report, please reach out.
 
-</h2>
+### MCDA Data
 
-<p class="orange-text">
-
-**This paragraph is orange and bolded using markdown syntax (yes, you can combine markdown and html!).**
-
-</p>
-
-# Quarto syntax
-
-Some text with just [this section]{.my-selector} styled
-
-# HTML syntax
-
-<p>Some text with just [this section]{.my-selector} styled</p>
-
-# Quarto syntax
-
-::: my-selector
-Some element (e.g. text) to style
-:::
-
-# HTML syntax
-
-::: my-selector
-Some element (e.g. text) to style
-:::
+![Figure 1. Data Collected on Alternative Criteria](MCDA_Data.png){fig-align="left" width="632"}

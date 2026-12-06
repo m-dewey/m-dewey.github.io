@@ -41,8 +41,8 @@ h1, h2 {
   text-align: center;
 }
 
-.orange-text {
-  color: $orange;
+.blue-text {
+  color: $primary_blue;
 }
 
 .sidebar-logo {
@@ -50,3 +50,24 @@ h1, h2 {
   object-fit: cover;
   aspect-ratio: 1/1;
   }
+
+.expertise-columns {
+  display: flex;
+  flex-direction: row;
+  column-gap: 50px;
+  width: 100%;
+  align-items: flex-start;
+}
+  
+.expertise-column {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.fa, .fa-solid {
+  margin-right: 8px;
+}
+
+.indent-text {
+  text-indent: 15px;
+}
