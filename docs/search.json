@@ -4,7 +4,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "The following map integrates 2015 USGS water use data and surface water data from the tigris package. Although existing water rights and transbasin transfers invalidate the story conveyed by this map, it’s nonetheless a useful visualization of water-mapping capabilities within R.",
+    "text": "The following map integrates 2015 USGS water use data as well as surface water data from the tigris package. Although existing water rights and transbasin transfers invalidate the story conveyed by this map, it’s nonetheless a useful visualization of water-mapping capabilities within R.",
     "crumbs": [
       "Projects"
     ]
@@ -14,7 +14,7 @@
     "href": "projects.html#interactive-spatial-map",
     "title": "Projects",
     "section": "",
-    "text": "The following map integrates 2015 USGS water use data and surface water data from the tigris package. Although existing water rights and transbasin transfers invalidate the story conveyed by this map, it’s nonetheless a useful visualization of water-mapping capabilities within R.",
+    "text": "The following map integrates 2015 USGS water use data as well as surface water data from the tigris package. Although existing water rights and transbasin transfers invalidate the story conveyed by this map, it’s nonetheless a useful visualization of water-mapping capabilities within R.",
     "crumbs": [
       "Projects"
     ]
@@ -45,6 +45,16 @@
     "title": "Academic Expertise",
     "section": "",
     "text": "The PSM has exposed me to a wide range of water sub-disciplines. Those include:",
+    "crumbs": [
+      "Academic Expertise"
+    ]
+  },
+  {
+    "objectID": "coursework.html#bachelor-of-arts",
+    "href": "coursework.html#bachelor-of-arts",
+    "title": "Academic Expertise",
+    "section": "",
+    "text": "Similarly, I built a foundation in science during my undergrad. That foundation includes:",
     "crumbs": [
       "Academic Expertise"
     ]

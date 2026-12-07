@@ -11,7 +11,7 @@ format:
 
 ## Interactive Spatial Map
 
-The following map integrates 2015 USGS water use data and surface water data from the tigris package. Although existing water rights and transbasin transfers invalidate the story conveyed by this map, it's nonetheless a useful visualization of water-mapping capabilities within R.
+The following map integrates 2015 USGS water use data as well as surface water data from the tigris package. Although existing water rights and transbasin transfers invalidate the story conveyed by this map, it's nonetheless a useful visualization of water-mapping capabilities within R.
 
 ### 2015 Primary Water Source and Total Surface Water Area by Colorado County
 
