@@ -1,5 +1,8 @@
 ---
 title: "Maddy Dewey"
+format:
+  html:
+    toc: false
 image: water1.jpg
 about: 
   template: trestles
@@ -14,7 +17,7 @@ about:
       href: mailto:maddy.dewey@colostate.edu
 ---
 
-**PURPOSE-DRIVEN PROBLEM SOLVER \| *Where People, Data, & Water Intersect***
+## **Purpose-Driven Problem Solver: *Where People, Data, & Water Intersect***
 
 ------------------------------------------------------------------------
 
@@ -22,7 +25,7 @@ My focus is water resources. I’ve spent the past decade honing skills in stake
 
 ------------------------------------------------------------------------
 
-{{< fa graduation-cap >}} **EDUCATION**
+## {{< fa graduation-cap >}} **EDUCATION**
 
 Colorado State University
 

@@ -14,21 +14,21 @@ engine: knitr
 
 The PSM has exposed me to a wide range of water sub-disciplines. Those include:
 
-#### {{< fa rotate >}} **Water Sustainability**
+#### {{< fa rotate >}} Water Sustainability
 
-#### {{< fa scale-balanced >}} **Water Law**
+#### {{< fa scale-balanced >}} Water Law
 
-#### {{< fa map-location-dot >}} **GIS**
+#### {{< fa map-location-dot >}} GIS
 
-#### {{< fa soap >}} **Water/Wastewater Treatment**
+#### {{< fa soap >}} Water/Wastewater Treatment
 
-#### {{< fa arrow-trend-down >}} **Demand Management**
+#### {{< fa arrow-trend-down >}} Demand Management
 
-#### {{< fa seedling >}} **Green Infrastructure**
+#### {{< fa seedling >}} Green Infrastructure
 
-#### {{< fa cloud-showers-water >}} **Stormwater Management**
+#### {{< fa cloud-showers-water >}} Stormwater Management
 
-#### {{< fa building-wheat >}} **Land Use**
+#### {{< fa building-wheat >}} Land Use
 :::
 
 ::: expertise-column
@@ -36,14 +36,14 @@ The PSM has exposed me to a wide range of water sub-disciplines. Those include:
 
 Similarly, I built a foundation in science during my undergrad. That foundation includes:
 
-#### {{< fa vial-virus >}} **Biology**
+#### {{< fa vial-virus >}} Biology
 
-#### {{< fa flask-vial >}} **Biochemistry**
+#### {{< fa flask-vial >}} Biochemistry
 
-#### {{< fa atom >}} **Organic Chemistry**
+#### {{< fa atom >}} Organic Chemistry
 
-#### {{< fa arrows-up-down-left-right >}} **Physics**
+#### {{< fa arrows-up-down-left-right >}} Physics
 
-#### {{< fa microscope >}} **Labwork (Confocal & Fluorescence Microscopy)**
+#### {{< fa microscope >}} Labwork (Confocal & Fluorescence Microscopy)
 :::
 :::::
