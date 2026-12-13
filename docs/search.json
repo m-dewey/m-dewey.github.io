@@ -4,7 +4,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "The following map integrates 2015 USGS water use data as well as surface water data from the tigris package. Although existing water rights and transbasin transfers invalidate the story conveyed by this map, it’s nonetheless a useful visualization of water-mapping capabilities within R.",
+    "text": "The following map integrates 2015 USGS water use data as well as surface water data from the tigris package. Although existing water rights and transbasin transfers complicate this map, it’s nonetheless a useful visualization of water-mapping capabilities within R.",
     "crumbs": [
       "Projects"
     ]
@@ -14,7 +14,7 @@
     "href": "projects.html#interactive-spatial-map",
     "title": "Projects",
     "section": "",
-    "text": "The following map integrates 2015 USGS water use data as well as surface water data from the tigris package. Although existing water rights and transbasin transfers invalidate the story conveyed by this map, it’s nonetheless a useful visualization of water-mapping capabilities within R.",
+    "text": "The following map integrates 2015 USGS water use data as well as surface water data from the tigris package. Although existing water rights and transbasin transfers complicate this map, it’s nonetheless a useful visualization of water-mapping capabilities within R.",
     "crumbs": [
       "Projects"
     ]
@@ -25,6 +25,16 @@
     "title": "Projects",
     "section": "Multi-Criterion Decision Analysis",
     "text": "Multi-Criterion Decision Analysis\nA Multi-Criterion Decision Analysis (MCDA) was undertaken to examine waste diversion solutions for Colorado Springs. Main objectives included identification of appropriate solutions, relevant criteria impacting sustainable outcomes, and stakeholder importance factors, ultimately using all three to investigate the best alternative for the city. Alternatives included Business as Usual, Pay-As-You-Throw, Composing, and Anaerobic Digestion. Three stakeholder groups were identified: Residential Waste Generators, Waste Managers, and Colorado Springs Government. Several criteria were identified for their relevance to one or all the alternatives and ranked based on stakeholder preferences using value-based and outranking-based methodology (WAM and PROMETHEE, respectively).\nAlthough several alternatives scored highly for individual criteria, one alternative stood out. The Pay-As-You-Throw alternative was highly rated across criteria and ranked the highest across stakeholder importance factors. This was consistent across WAM and PROMETHEE models. Overall, the results of the MCDA indicate that the most promising waste diversion alternative for Colorado Springs is a Pay-As-You-Throw program.\nTo view the full report, please reach out.\n\nMCDA Data\n\n\n\nFigure 1. Data Collected on Alternative Criteria",
+    "crumbs": [
+      "Projects"
+    ]
+  },
+  {
+    "objectID": "projects.html#undergraduate-research",
+    "href": "projects.html#undergraduate-research",
+    "title": "Projects",
+    "section": "Undergraduate Research",
+    "text": "Undergraduate Research\nAs an undergraduate, my research focused on genes encoding ATP-binding cassette (ABC) transporters, specifically the ABCG family, and their roles in organelle positioning. I studied the model organism Caenorhabditis elegans (C. elegans), a microscopic nematode commonly used in developmental biology.\nDuring embryonic development, intestinal epithelial cells establish apical-basal polarity, with the apical side representing the intestinal lumen (midline) and the basal side facing outward. C. elegans form specialized lysosome-related organelles within their intestinal cells and under normal conditions, these “gut granules” become enriched toward the basal side of these cells. However, mutations in two genes, wht-2 and wht-7, individually disrupt this observation, resulting in abnormal apical (midline) gut granule enrichment.\n\nKey Players\n\nwht-2 and wht-7: Genes encoding the WHT-2 and WHT-7 ABCG proteins, respectively. Both are implicated in maintaining gut granule positioning and are suspected to function together as a heterodimer. Theoretically, if one or both WHT proteins are miscoded or absent, the membrane transport protein cannot form or function.\nmrp-4: Gene encoding the MRP-4 protein, an ABCC-trasporter found in gut granule membranes.\nGLO-1: A traffic control Rab protein that aids in cellular differentiation (how/what/where organelles form in the cell). Its localization in gut granules is disrupted in wht-2 mutants.\n\n\n\nExperiments\nInterestingly, when a wht-2 mutant also lacks expression of the mrp-4 gene, midline gut granule enrichment is suppressed and the gut granules are observed to localize normally. My initial experiment aimed to determine if wht-7 midline enrichment would be similarly suppressed by mrp-4, potentially reaffirming the hypothesis that the functions of WHT-2 and WHT-7 are linked (heterodimers) or at least, functionally associated. This experiment used RNAi to knock down the expression of mrp-4. Results indicated that in the absence of MRP-4, both mutants presented the typical gut granule phenotype.\nMy second experiment aimed to test a molecular mechanism. This experiment sought to understand how MRP-4 and WHT-2 interact, specifically via GLO-1. GLO-1 is a type of Rab protein, serving to coordinate functions within the cell. In a wht-2 mutant, gut granules lose GLO-1 localization. If knockdown of mrp-4 suppresses irregular midline enrichment, what if it also rescues GLO-1 localization? This experiment utilized a wht-2; mrp-4 double mutant, meaning that no WHT-2 or MRP-4 proteins could be produced by the model organism. Results did not support a direct mechanism between MRP-4 and GLO-1.\n\n\nNematodally Cool: Research Mechanisms and Figures",
     "crumbs": [
       "Projects"
     ]
@@ -71,7 +81,7 @@
     "href": "index.html",
     "title": "Maddy Dewey",
     "section": "",
-    "text": "My focus is water resources. I’ve spent the past decade honing skills in stakeholder relations and data science, ultimately searching for a meaningful field to apply myself. Realization dawned when I learned about work in water; it’s dynamic, community-centered, data-driven, and multidisciplinary. Those features reflect my personal values and strengths and water has become my why.",
+    "text": "Water has become my why.\nI’ve spent the past decade honing skills in stakeholder relations and data science, ultimately searching for a meaningful field to apply myself. Realization dawned when I learned about work in water; it’s dynamic, community-centered, data-driven, and multidisciplinary. Pursuing this work feels purposeful knowing that it caters to my values as much as my strengths.",
     "crumbs": [
       "About"
     ]
@@ -81,7 +91,7 @@
     "href": "index.html#purpose-driven-problem-solver-where-people-data-water-intersect",
     "title": "Maddy Dewey",
     "section": "",
-    "text": "My focus is water resources. I’ve spent the past decade honing skills in stakeholder relations and data science, ultimately searching for a meaningful field to apply myself. Realization dawned when I learned about work in water; it’s dynamic, community-centered, data-driven, and multidisciplinary. Those features reflect my personal values and strengths and water has become my why.",
+    "text": "Water has become my why.\nI’ve spent the past decade honing skills in stakeholder relations and data science, ultimately searching for a meaningful field to apply myself. Realization dawned when I learned about work in water; it’s dynamic, community-centered, data-driven, and multidisciplinary. Pursuing this work feels purposeful knowing that it caters to my values as much as my strengths.",
     "crumbs": [
       "About"
     ]

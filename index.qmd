@@ -17,11 +17,13 @@ about:
       href: mailto:maddy.dewey@colostate.edu
 ---
 
-## **Purpose-Driven Problem Solver: *Where People, Data, & Water Intersect***
+## **Purpose-Driven Problem Solver:** <br>**Where People, Data, & Water Intersect**
 
 ------------------------------------------------------------------------
 
-My focus is water resources. I’ve spent the past decade honing skills in stakeholder relations and data science, ultimately searching for a meaningful field to apply myself. Realization dawned when I learned about work in water; it's dynamic, community-centered, data-driven, and multidisciplinary. Those features reflect my personal values and strengths and water has become my *why*.
+Water has become my *why*.
+
+I’ve spent the past decade honing skills in stakeholder relations and data science, ultimately searching for a meaningful field to apply myself. Realization dawned when I learned about work in water; it's dynamic, community-centered, data-driven, and multidisciplinary. Pursuing this work feels purposeful knowing that it caters to my values as much as my strengths.
 
 ------------------------------------------------------------------------
 

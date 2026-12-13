@@ -7,11 +7,14 @@ format:
     toc-depth: 4
     toc-location: right
     toc-title: "On this Page"
+    toc-expand: true
+    grid:
+      margin-width: 500px
 ---
 
 ## Interactive Spatial Map
 
-The following map integrates 2015 USGS water use data as well as surface water data from the tigris package. Although existing water rights and transbasin transfers invalidate the story conveyed by this map, it's nonetheless a useful visualization of water-mapping capabilities within R.
+The following map integrates 2015 USGS water use data as well as surface water data from the tigris package. Although existing water rights and transbasin transfers complicate this map, it's nonetheless a useful visualization of water-mapping capabilities within R.
 
 ### 2015 Primary Water Source and Total Surface Water Area by Colorado County
 
@@ -126,3 +129,30 @@ To view the full report, please reach out.
 ### MCDA Data
 
 ![Figure 1. Data Collected on Alternative Criteria](MCDA_Data.png){fig-align="left" width="632"}
+
+## Undergraduate Research
+
+As an undergraduate, my research focused on genes encoding ATP-binding cassette (ABC) transporters, specifically the ABCG family, and their roles in organelle positioning. I studied the model organism *Caenorhabditis elegans* (*C. elegans*), a microscopic nematode commonly used in developmental biology.
+
+During embryonic development, intestinal epithelial cells establish apical-basal polarity, with the apical side representing the intestinal lumen (midline) and the basal side facing outward. *C. elegans* form specialized lysosome-related organelles within their intestinal cells and under normal conditions, these "gut granules" become enriched toward the basal side of these cells. However, mutations in two genes, *wht-2* and *wht-7*, individually disrupt this observation, resulting in abnormal apical (midline) gut granule enrichment.
+
+### Key Players
+
+- *wht-2 and wht-7*: Genes encoding the WHT-2 and WHT-7 ABCG proteins, respectively. Both are implicated in maintaining gut granule positioning and are suspected to function together as a heterodimer. Theoretically, if one or both WHT proteins are miscoded or absent, the membrane transport protein cannot form or function.
+
+- *mrp-4*: Gene encoding the MRP-4 protein, an ABCC-trasporter found in gut granule membranes.
+
+- GLO-1: A traffic control Rab protein that aids in cellular differentiation (how/what/where organelles form in the cell). Its localization in gut granules is disrupted in *wht-2* mutants.
+
+### Experiments
+
+Interestingly, when a *wht-2* mutant also lacks expression of the *mrp-4* gene, midline gut granule enrichment is suppressed and the gut granules are observed to localize normally. My initial experiment aimed to determine if *wht-7* midline enrichment would be similarly suppressed by *mrp-4*, potentially reaffirming the hypothesis that the functions of WHT-2 and WHT-7 are linked (heterodimers) or at least, functionally associated. This experiment used RNAi to knock down the expression of *mrp-4*. Results indicated that in the absence of MRP-4, both mutants presented the typical gut granule phenotype.
+
+My second experiment aimed to test a molecular mechanism. This experiment sought to understand how MRP-4 and WHT-2 interact, specifically via GLO-1. GLO-1 is a type of Rab protein, serving to coordinate functions within the cell. In a wht-2 mutant, gut granules lose GLO-1 localization. If knockdown of mrp-4 suppresses irregular midline enrichment, what if it also rescues GLO-1 localization? This experiment utilized a *wht-2*; *mrp-4* double mutant, meaning that no WHT-2 or MRP-4 proteins could be produced by the model organism. Results did not support a direct mechanism between MRP-4 and GLO-1.
+
+### Nematodally Cool: Research Mechanisms and Figures
+
+```{r out.height = "800px", out.width='1000px', echo=F}
+#| column: screen-right
+knitr::include_graphics("./project_data/FOS_Poster.pdf")
+```
