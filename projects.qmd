@@ -12,6 +12,10 @@ format:
       margin-width: 500px
 ---
 
+```{=html}
+<div style="height: 35px;"></div>
+```
+
 ## Interactive Spatial Map
 
 The following map integrates 2015 USGS water use data as well as surface water data from the tigris package. Although existing water rights and transbasin transfers complicate this map, it's nonetheless a useful visualization of water-mapping capabilities within R.
@@ -132,13 +136,13 @@ To view the full report, please reach out.
 
 ## Undergraduate Research
 
-As an undergraduate, my research focused on genes encoding ATP-binding cassette (ABC) transporters, specifically the ABCG family, and their roles in organelle positioning. I studied the model organism *Caenorhabditis elegans* (*C. elegans*), a microscopic nematode commonly used in developmental biology.
+My research focused on genes that encode ATP-binding cassette (ABC) transporters, specifically the ABCG family, and their roles in organelle localization. To conduct that research, I studied the model organism *Caenorhabditis elegans* (*C. elegans*), a microscopic nematode commonly used in developmental biology.
 
-During embryonic development, intestinal epithelial cells establish apical-basal polarity, with the apical side representing the intestinal lumen (midline) and the basal side facing outward. *C. elegans* form specialized lysosome-related organelles within their intestinal cells and under normal conditions, these "gut granules" become enriched toward the basal side of these cells. However, mutations in two genes, *wht-2* and *wht-7*, individually disrupt this observation, resulting in abnormal apical (midline) gut granule enrichment.
+During embryonic development, intestinal epithelial cells establish apical-basal polarity, with the apical side representing the intestinal lumen (midline) and the basal side facing outward. *C. elegans* form specialized lysosome-related organelles within their intestinal cells and under normal conditions, these "gut granules" enrich the basal pole. However, mutations in two genes, *wht-2* and *wht-7*, individually disrupt this observation, resulting in abnormal apical (midline) gut granule enrichment.
 
 ### Key Players
 
-- *wht-2 and wht-7*: Genes encoding the WHT-2 and WHT-7 ABCG proteins, respectively. Both are implicated in maintaining gut granule positioning and are suspected to function together as a heterodimer. Theoretically, if one or both WHT proteins are miscoded or absent, the membrane transport protein cannot form or function.
+- *wht-2 and wht-7*: Genes encoding the WHT-2 and WHT-7 ABCG proteins, respectively. Both are implicated in maintaining gut granule localization and are suspected to function together as a heterodimer. Theoretically, if one or both WHT proteins are miscoded or absent, the membrane transport protein cannot form or function.
 
 - *mrp-4*: Gene encoding the MRP-4 protein, an ABCC-trasporter found in gut granule membranes.
 

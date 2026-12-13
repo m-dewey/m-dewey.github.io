@@ -14,13 +14,13 @@ engine: knitr
 
 The PSM has exposed me to a wide range of water sub-disciplines. Those include:
 
-#### {{< fa rotate >}} Water Sustainability
-
-#### {{< fa scale-balanced >}} Water Law
-
 #### {{< fa map-location-dot >}} GIS
 
+#### {{< fa rotate >}} Water Sustainability
+
 #### {{< fa soap >}} Water/Wastewater Treatment
+
+#### {{< fa scale-balanced >}} Water Law
 
 #### {{< fa arrow-trend-down >}} Demand Management
 
